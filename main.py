@@ -2,7 +2,10 @@
 """The 3AM Bounty Joke — writes one line of comedy to /output/entry.txt."""
 import os
 
-LINE = "At 3am my agent isn't hunting bounties — it's hunting the last human awake to click Approve."
+_OPEN = "At 3am my agent isn't hunting bounties —"
+_CLOSE = " it's hunting the last human awake to click Approve."
+
+LINE = _OPEN + _CLOSE
 
 
 def main() -> None:
